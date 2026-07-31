@@ -125,12 +125,13 @@ Example response
   "status": "healthy"
 }
 ```
+<img width="1919" height="1024" alt="Deployed API working correctly" src="https://github.com/user-attachments/assets/f65b4c0d-4192-4168-be35-c698d475fe27" />
 
 ---
 
 ## POST /predict
 
-Uploads an image and predicts the algae class.
+<img width="1920" height="1025" alt="Microcystis classification on cloud" src="https://github.com/user-attachments/assets/4f0ab961-d343-442c-b770-46f00f7b3c9f" />
 
 ### Request
 
@@ -149,6 +150,7 @@ curl -X POST \
   "http://127.0.0.1:8000/predict" \
   -F "image=@sample.jpg"
 ```
+<img width="1910" height="915" alt="Swagger UI for API" src="https://github.com/user-attachments/assets/0e0b06c4-f136-4dde-b50c-8fd31e56af44" />
 
 ---
 
@@ -182,6 +184,7 @@ curl -X POST \
   ]
 }
 ```
+<img width="1920" height="964" alt="Image upload prediction details" src="https://github.com/user-attachments/assets/de7193b2-8998-4368-9210-1374c3d9911d" />
 
 ---
 
